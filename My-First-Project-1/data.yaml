@@ -1,0 +1,12 @@
+names:
+- hat
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: my-first-project-ln8th
+  url: https://universe.roboflow.com/myworkspace-5ebux/my-first-project-ln8th/dataset/1
+  version: 1
+  workspace: myworkspace-5ebux
+test: ../test/images
+train: ../train/images
+val: ../train/images
